@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Conference Registration</string>
+    <string name="conference_url">https://www.ankarasci.edu.tr</string>
+
+    <string name="nav_register">Register</string>
+    <string name="nav_verify">Verify</string>
+
+    <string name="hint_user_id">User ID</string>
+    <string name="hint_full_name">Full Name</string>
+    <string name="label_title">Title</string>
+    <string name="label_registration_type">Registration Type</string>
+    <string name="btn_register">Register</string>
+    <string name="btn_verify">Verify</string>
+    <string name="btn_conference_website">Conference Website</string>
+
+    <string name="status_waiting">Waiting…</string>
+    <string name="status_not_found">User not found</string>
+    <string name="status_verified">Verified</string>
+    <string name="error_invalid_id">Please enter a valid numeric User ID.</string>
+    <string name="error_empty_name">Please enter Full Name.</string>
+    <string name="error_select_type">Please select a Registration Type.</string>
+    <string name="error_duplicate_id">This User ID already exists. Please use a unique ID.</string>
+    <string name="error_camera_denied">Camera permission denied. Photo is required to register.</string>
+    <string name="error_camera_failed">Could not capture photo.</string>
+    <string name="error_photo_required">Please take a photo to register.</string>
+</resources>

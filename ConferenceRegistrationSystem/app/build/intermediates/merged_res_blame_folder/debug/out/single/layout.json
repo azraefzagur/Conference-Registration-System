@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "C:\\Users\\Azra\\.gradle\\daemon\\8.2\\edu.asu.ceng443.conference.app-mergeDebugResources-51:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\Azra\\.gradle\\daemon\\8.2\\edu.asu.ceng443.conference.app-main-54:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "edu.asu.ceng443.conference.app-mergeDebugResources-51:/layout/fragment_verification.xml",
+        "source": "edu.asu.ceng443.conference.app-main-54:/layout/fragment_verification.xml"
+    },
+    {
+        "merged": "edu.asu.ceng443.conference.app-mergeDebugResources-51:/layout/fragment_registration.xml",
+        "source": "edu.asu.ceng443.conference.app-main-54:/layout/fragment_registration.xml"
+    },
+    {
+        "merged": "C:\\Users\\Azra\\.gradle\\daemon\\8.2\\edu.asu.ceng443.conference.app-mergeDebugResources-51:\\layout\\fragment_registration.xml",
+        "source": "C:\\Users\\Azra\\.gradle\\daemon\\8.2\\edu.asu.ceng443.conference.app-main-54:\\layout\\fragment_registration.xml"
+    },
+    {
+        "merged": "C:\\Users\\Azra\\.gradle\\daemon\\8.2\\edu.asu.ceng443.conference.app-mergeDebugResources-51:\\layout\\fragment_verification.xml",
+        "source": "C:\\Users\\Azra\\.gradle\\daemon\\8.2\\edu.asu.ceng443.conference.app-main-54:\\layout\\fragment_verification.xml"
+    }
+]

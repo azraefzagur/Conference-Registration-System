@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "C:\\Users\\Azra\\.gradle\\daemon\\8.2\\edu.asu.ceng443.conference.app-merged_res-52:\\navigation_nav_graph.xml.flat",
+        "source": "C:\\Users\\Azra\\.gradle\\daemon\\8.2\\edu.asu.ceng443.conference.app-main-54:\\navigation\\nav_graph.xml"
+    },
+    {
+        "merged": "C:\\Users\\Azra\\.gradle\\daemon\\8.2\\edu.asu.ceng443.conference.app-merged_res-52:\\drawable_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Azra\\.gradle\\daemon\\8.2\\edu.asu.ceng443.conference.app-main-54:\\drawable\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Azra\\.gradle\\daemon\\8.2\\edu.asu.ceng443.conference.app-merged_res-52:\\layout_fragment_verification.xml.flat",
+        "source": "C:\\Users\\Azra\\.gradle\\daemon\\8.2\\edu.asu.ceng443.conference.app-main-54:\\layout\\fragment_verification.xml"
+    },
+    {
+        "merged": "edu.asu.ceng443.conference.app-merged_res-52:/layout_fragment_verification.xml.flat",
+        "source": "edu.asu.ceng443.conference.app-main-54:/layout/fragment_verification.xml"
+    },
+    {
+        "merged": "C:\\Users\\Azra\\.gradle\\daemon\\8.2\\edu.asu.ceng443.conference.app-merged_res-52:\\xml_file_paths.xml.flat",
+        "source": "C:\\Users\\Azra\\.gradle\\daemon\\8.2\\edu.asu.ceng443.conference.app-main-54:\\xml\\file_paths.xml"
+    },
+    {
+        "merged": "edu.asu.ceng443.conference.app-merged_res-52:/layout_fragment_registration.xml.flat",
+        "source": "edu.asu.ceng443.conference.app-main-54:/layout/fragment_registration.xml"
+    },
+    {
+        "merged": "C:\\Users\\Azra\\.gradle\\daemon\\8.2\\edu.asu.ceng443.conference.app-merged_res-52:\\layout_fragment_registration.xml.flat",
+        "source": "C:\\Users\\Azra\\.gradle\\daemon\\8.2\\edu.asu.ceng443.conference.app-main-54:\\layout\\fragment_registration.xml"
+    },
+    {
+        "merged": "C:\\Users\\Azra\\.gradle\\daemon\\8.2\\edu.asu.ceng443.conference.app-merged_res-52:\\drawable_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Azra\\.gradle\\daemon\\8.2\\edu.asu.ceng443.conference.app-main-54:\\drawable\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Azra\\.gradle\\daemon\\8.2\\edu.asu.ceng443.conference.app-merged_res-52:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\Azra\\.gradle\\daemon\\8.2\\edu.asu.ceng443.conference.app-main-54:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\Azra\\.gradle\\daemon\\8.2\\edu.asu.ceng443.conference.app-merged_res-52:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Azra\\.gradle\\daemon\\8.2\\edu.asu.ceng443.conference.app-main-54:\\layout\\activity_main.xml"
+    }
+]

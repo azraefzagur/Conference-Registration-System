@@ -1,0 +1,191 @@
+ANKARA SCIENCE UNIVERSITY
+FACULTY OF ENGINEERING
+Department of Computer Engineering
+
+Course Code: CENG 443
+Course Name: Mobile Applications
+Lecturer: Assoc. Prof. Dr. Onder Eyecioğlu
+Project Title: Conference Registration & Verification System
+
+Student Name: Azra Efza Gür
+Student Number: 220201025
+
+GitHub Repository Link:
+https://github.com/azraefzagur/Conference-Registration-System.git
+
+1. Introduction
+
+This project presents the design and implementation of a Conference Registration & Verification System developed as a single Android application. The main objective of the system is to register conference participants, store their information locally, and verify their registration status efficiently during the event.
+
+The application strictly follows the requirements defined in the CENG 443 Final Project specification and is developed using Kotlin, MVVM architecture, and Room Persistence Library. Modern Android development principles are applied to ensure maintainability, scalability, and robustness.
+
+2. Project Objective
+
+The objective of this project is to develop an Android application with two main modules:
+
+Module A: Participant Registration
+
+Module B: Participant Verification
+
+The system allows users to:
+
+Register participants with personal information and an optional profile photo
+
+Store all data locally using Room Database
+
+Verify participants by User ID and provide visual feedback based on registration type
+
+3. Technical Specifications
+
+Programming Language: Kotlin
+
+Architecture: MVVM (Model–View–ViewModel)
+
+Database: Room Persistence Library (SQLite)
+
+UI Technology: XML-based layouts
+
+Hardware Integration: Camera access via Android Intent
+
+State Management: LiveData
+
+4. System Architecture
+
+The application is designed using the MVVM architectural pattern, which separates concerns into three main layers:
+
+4.1 Data Layer
+
+Entity classes defining database tables
+
+DAO interfaces for database operations
+
+Room Database instance
+
+Repository layer that abstracts data access
+
+4.2 ViewModel Layer
+
+Handles UI-related business logic
+
+Communicates with the Repository
+
+Exposes observable LiveData objects
+
+4.3 UI Layer
+
+Single Activity hosting Fragments
+
+Separate fragments for Registration and Verification modules
+
+Observes LiveData to update UI reactively
+
+This architecture improves code readability, testability, and long-term maintainability.
+
+5. Module A – Participant Registration
+5.1 Description
+
+Module A provides the interface for registering new conference participants. All entered information is validated and stored locally in the Room database.
+
+5.2 Input Fields
+
+The registration screen includes the following inputs:
+
+User ID: Unique integer identifier
+
+Full Name: Text input
+
+Title: Spinner selection
+
+Professor
+
+Doctor
+
+Student
+
+Registration Type: RadioGroup selection
+
+Type 1 – Full Registration
+
+Type 2 – Student Registration
+
+Type 3 – No Registration
+
+5.3 Camera Integration
+
+A profile photo can be captured by tapping an ImageView placeholder.
+
+The device camera is opened using an Intent.
+
+The captured image’s file path is stored in the Room database.
+
+If camera permission is denied, the application continues without crashing and allows registration without a photo.
+
+5.4 Data Validation
+
+User IDs are enforced to be unique.
+
+If a duplicate User ID is entered, the insertion is blocked and an error message is displayed.
+
+This ensures data consistency and prevents invalid entries.
+
+6. Module B – Participant Verification
+6.1 Description
+
+Module B simulates the conference verification desk and allows staff to verify participants using their User ID.
+
+6.2 Verification Process
+
+The user enters a User ID and clicks the Verify button.
+
+The local Room database is queried through the ViewModel and Repository.
+
+Results are observed using LiveData.
+
+6.3 UI Feedback and Logic
+
+User Not Found
+
+Error message is displayed
+
+Background color changes to RED
+
+User Found
+
+Participant’s photo, name, and title are displayed
+
+Background color changes based on registration type:
+
+Type 1 (Full) → GREEN
+
+Type 2 (Student) → BLUE
+
+Type 3 (None) → ORANGE
+
+This dynamic color-based feedback enables quick and intuitive verification.
+
+7. Additional Features
+7.1 Conference Website Access
+
+A button is provided to open the official conference website.
+
+The URL is stored in strings.xml using the key conference_url.
+
+The website is opened via a browser Intent.
+
+7.2 Error Handling
+
+The application does not crash if:
+
+A User ID is not found
+
+Camera permission is denied
+
+Proper error messages are displayed to the user.
+
+Navigation between screens works smoothly.
+
+8. Conclusion
+
+The Conference Registration & Verification System fulfills all the requirements defined in the CENG 443 Final Project specification. By utilizing MVVM architecture, Room Database, and LiveData, the application achieves clean separation of concerns, reliable data handling, and responsive user interaction.
+
+The project demonstrates practical Android development skills and provides a solid foundation for real-world conference management applications.

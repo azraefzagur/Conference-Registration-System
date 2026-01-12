@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="black">#000000</color>
+    <color name="pink_200">#F8BBD0</color>
+    <color name="pink_500">#E91E63</color>
+    <color name="pink_700">#C2185B</color>
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="verify_blue">#82B1FF</color>
+    <color name="verify_green">#69F0AE</color>
+    <color name="verify_neutral">#F5F5F5</color>
+    <color name="verify_orange">#FFD180</color>
+    <color name="verify_red">#FF8A80</color>
+    <color name="white">#FFFFFF</color>
+    <dimen name="padding_m">16dp</dimen>
+    <dimen name="padding_s">12dp</dimen>
+    <dimen name="padding_xs">8dp</dimen>
+    <dimen name="photo_size">120dp</dimen>
+    <string name="app_name">Conference Registration</string>
+    <string name="btn_conference_website">Conference Website</string>
+    <string name="btn_register">Register</string>
+    <string name="btn_verify">Verify</string>
+    <string name="conference_url">https://www.ankarasci.edu.tr</string>
+    <string name="error_camera_denied">Camera permission denied. Photo is required to register.</string>
+    <string name="error_camera_failed">Could not capture photo.</string>
+    <string name="error_duplicate_id">This User ID already exists. Please use a unique ID.</string>
+    <string name="error_empty_name">Please enter Full Name.</string>
+    <string name="error_invalid_id">Please enter a valid numeric User ID.</string>
+    <string name="error_photo_required">Please take a photo to register.</string>
+    <string name="error_select_type">Please select a Registration Type.</string>
+    <string name="hint_full_name">Full Name</string>
+    <string name="hint_user_id">User ID</string>
+    <string name="label_registration_type">Registration Type</string>
+    <string name="label_title">Title</string>
+    <string name="nav_register">Register</string>
+    <string name="nav_verify">Verify</string>
+    <string name="status_not_found">User not found</string>
+    <string name="status_verified">Verified</string>
+    <string name="status_waiting">Waiting…</string>
+    <style name="Theme.ConferenceRegistrationSystem" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/pink_500</item>
+        <item name="colorPrimaryVariant">@color/pink_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/pink_200</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:statusBarColor" ns1:targetApi="l">@color/pink_700</item>
+    </style>
+</resources>
